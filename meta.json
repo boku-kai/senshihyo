@@ -1,0 +1,33 @@
+{
+ "id": "w189",
+ "repo": "senshihyo",
+ "repository": "https://github.com/boku-kai/senshihyo",
+ "title": "宣示表",
+ "writer": "鍾繇",
+ "script": "楷書",
+ "era": "魏",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 351,
+  "books": [
+   {
+    "book": "宋拓晋唐小楷 宣示表・還示帖 (1932 年の複製)",
+    "year": "1932",
+    "source": "https://dl.ndl.go.jp/pid/1192938",
+    "holder": "国立国会図書館",
+    "count": 351,
+    "scripts": {
+     "楷書": 351
+    }
+   }
+  ]
+ }
+}
